@@ -1,0 +1,354 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+   .contenedor {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: #000000;
+    border-bottom: 3px solid #cc99cc;
+    z-index: 100;
+}
+
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding: 1px 20px;
+}
+
+#logo {
+    margin: 0;
+    padding: 0;
+    width: 220px; /* un poco más grande */
+    height: auto;
+}
+
+#logo img {
+    display: block;
+    width: 150px; /* antes 150px */
+    height: auto;
+}
+
+nav ul li a {
+    color: #ffffff;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px; /* antes 18px, para que acompañe el header más grande */
+    letter-spacing: 1px;
+    padding: 10px 12px; /* un poco más de aire */
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #cc99cc;
+}
+header .contenedor {
+    min-height: 120px;
+}
+
+#BANNER {
+    position: relative;
+}
+
+
+.contenedor-banner {
+    position: relative;
+}
+
+.contenedor-banner figure img {
+
+    width: 100%;
+    height: 875px;
+    margin:auto;
+    object-fit: cover;
+    box-sizing: border-box;
+    object-position: center bottom;
+}
+.titulo {
+    position: absolute;
+    top: 20px;      /* antes: bottom: 30px */
+    left: 0;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 60px;
+    letter-spacing: 6px;
+    color: #ffffff;
+    text-shadow: 2px 2px 6px #cc99cc;
+}
+    
+
+#NOSOTROS {
+    padding: 50px 0;
+    scroll-margin-top: 120px; 
+}
+
+#NOSOTROS h2 {
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    color: #cc99cc;
+}
+#NOSOTROS .contenedor-historia,
+#NOSOTROS .contenedor-integrantes {
+    width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+.contenedor-historia,
+.contenedor-integrantes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;   /* volvemos a center para que la imagen se ubique en medio del bloque de texto */
+    gap: 30px;
+    margin-bottom: 60px;
+}
+.contenedor-historia h3,
+.contenedor-integrantes h3 {
+    flex: 1 1 100%;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+    color: #cc99cc;
+}
+
+.contenedor-historia p,
+.contenedor-integrantes p {
+    flex: 1 1 45%;      /* antes: 320px → ahora mide igual que la imagen */
+    order: 1;           /* texto primero (izquierda) */
+    line-height: 24px;
+    color: #ffffff;
+    text-align: justify;
+}
+
+.contenedor-historia figure,
+.contenedor-integrantes figure {
+    flex: 1 1 45%;       /* mismo tamaño que el texto */
+    order: 2;            /* imagen al final (derecha) */
+}
+
+.contenedor-historia img,
+.contenedor-integrantes img {
+    width: 100%;
+    max-width: 800px;    /* achica la imagen */
+    margin: 0 auto;      /* la centra dentro de su columna */
+    border-radius: 6px;
+}
+
+
+#PUBLICIDAD {
+    background-color: #FFFFFF;
+    border-top: 1px solid #cc99cc;
+    border-bottom: 1px solid #cc99cc;
+    padding: 60px 0;
+    text-align: center;
+    scroll-margin-top: 120px;
+}
+
+#PUBLICIDAD h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    color: #cc99cc;
+}
+
+#PUBLICIDAD .contenedor-sponsors {
+    width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.contenedor-sponsors figure {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.contenedor-sponsors img {
+    width: 120px;
+    filter: grayscale(100%);
+    opacity: 0.8;
+    transition: filter 0.3s, opacity 0.3s;
+}
+
+.contenedor-sponsors a:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+#DISCOS {
+    padding: 70px 0;
+    scroll-margin-top: 120px;
+}
+
+.separacion {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.separacion h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 42px;
+    letter-spacing: 2px;
+    color: #cc99cc;
+    margin-bottom: 10px;
+}
+
+.separacion p {
+    color: #ffffff;
+}
+
+#DISCOS .contenedor-discos {
+    width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.contenedor-discos ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.contenedor-discos li {
+    flex: 1 1 300px;
+    max-width: 320px;
+    background-color: #000000;
+    border: 1px solid #cc99cc;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.contenedor-discos li:hover {
+    transform: translateY(-6px);
+}
+
+.contenedor-discos img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 15px auto;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.contenedor-discos h3 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #cc99cc;
+    margin-bottom: 10px;
+}
+
+.contenedor-discos p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #ffffff;
+}
+
+footer {
+    background-color: #000000;
+    border-top: 3px solid #cc99cc;
+    padding: 50px 0;
+    text-align: center;
+}
+
+footer > div {
+    width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+footer p {
+    color: #ffffff;
+    line-height: 22px;
+    margin-bottom: 12px;
+}
+
+footer figure.contenedor-integrantes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+footer figure.contenedor-integrantes img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #cc99cc;
+}
+
+.contenedor-redes ul {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.contenedor-redes img {
+    width: 70px;
+    height: 70px;
+    transition: transform 0.3s;
+}
+
+.contenedor-redes a:hover img {
+    transform: translateY(-4px);
+}
